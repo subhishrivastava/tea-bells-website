@@ -101,3 +101,28 @@ button{font:inherit}
 }
 @media(max-width:390px){.wheel-link{width:72px;font-size:8px}.wheel-center{inset:39%}.wheel-center small{font-size:6px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+/* Tea Bells logo visibility fix */
+.logo-split {
+    position: absolute;
+    width: min(56vw, 260px);
+    height: min(56vw, 260px);
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.logo-split img {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 200%;
+    left: 0;
+    object-fit: cover;
+}
+
+.logo-top img {
+    top: 0;
+}
+
+.logo-bottom img {
+    bottom: 0;
+}
