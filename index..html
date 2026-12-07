@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the Tea Bells menu — Taste of Champaran.">
+  <title>Tea Bells | Taste of Champaran</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="menu-data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="intro" id="intro" aria-label="Tea Bells introduction">
+    <div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div>
+    <div class="logo-split logo-top"><img src="assets/Logo.jpeg" alt=""></div>
+    <div class="logo-split logo-bottom"><img src="assets/Logo.jpeg" alt=""></div>
+    <p class="intro-caption">A taste of Champaran</p>
+  </div>
+
+  <header class="site-header" id="home">
+    <img class="header-signboard" src="assets/Header.jpeg" alt="Tea Bells — Taste of Champaran">
+    <nav class="top-nav">
+      <a href="#menu">Explore Menu</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="welcome">
+      <p class="eyebrow">CHAI · FOOD · GOOD TIMES</p>
+      <h1>A taste of <em>Champaran.</em></h1>
+      <p>From a comforting cup of chai to your favourite bites, find something to love at Tea Bells.</p>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">MADE FOR EVERY CRAVING</p>
+        <h2>Explore our menu</h2>
+        <p>Spin the wheel or choose any of the 11 sections to explore dishes, descriptions and prices.</p>
+      </div>
+      <div class="wheel-wrap">
+        <div class="wheel-glow"></div>
+        <div class="wheel" id="menuWheel" aria-label="Rotating menu wheel">
+          <div class="wheel-track" id="wheelTrack"></div>
+          <div class="wheel-center" aria-label="Tea Bell">
+            <span>Tea Bell</span>
+            <small>Taste of Champaran</small>
+          </div>
+        </div>
+        <p class="wheel-hint">SELECT A CATEGORY</p>
+      </div>
+      <div class="category-shortcuts" id="categoryShortcuts" aria-label="Menu category links"></div>
+    </section>
+
+    <section class="menu-detail" id="menuDetail" hidden>
+      <div class="detail-inner">
+        <button class="back-button" id="backButton" type="button">← Back to all categories</button>
+        <p class="eyebrow">TEA BELLS · MENU</p>
+        <h2 id="detailTitle"></h2>
+        <p class="detail-description" id="detailDescription"></p>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+
+    <section class="connect-section">
+      <p class="eyebrow">GOOD FOOD TASTES EVEN BETTER WHEN SHARED</p>
+      <h2>Stay connected with us</h2>
+      <div class="social-links">
+        <a href="https://zomato.onelink.me/xqzv/wt0d9dnw" target="_blank" rel="noopener noreferrer">Order on Zomato ↗</a>
+        <a href="https://www.instagram.com/teabells2023?cnvx=aXlpMTA3YWkwMnoy" target="_blank" rel="noopener noreferrer">Follow on Instagram ↗</a>
+      </div>
+    </section>
+
+    <section class="franchise-section">
+      <p class="eyebrow">GROW WITH TEA BELLS</p>
+      <h2>Be a part of Tea Bells</h2>
+      <p>Interested in bringing the Tea Bells experience to your city? Connect with us for franchise enquiries.</p>
+      <div class="contact-links">
+        <a href="tel:6252359888">Call: 6252359888</a>
+        <a href="mailto:enqury@teabells.com">Email: enqury@teabells.com</a>
+      </div>
+      <p class="chaipreneur">Become a <strong>Chaipreneur.</strong></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>TEA BELLS · TASTE OF CHAMPARAN</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>
